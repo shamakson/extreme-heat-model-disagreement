@@ -2,35 +2,6 @@
 """
 Script 14 — sub-threshold persistence and spatially balanced one-to-one matching.
 
-Purpose
--------
-This script addresses two remaining reviewer concerns using the block cache
-created by Script 13:
-
-1. OUT-OF-DEFINITION PERSISTENCE
-   Reference R1 uses baseline temperatures in (P95-1, P95].
-   We test whether it contains information about recruitment from progressively
-   deeper, NON-OVERLAPPING baseline bands:
-
-       +1 -> +2 C : (P95-2, P95-1]
-       +2 -> +3 C : (P95-3, P95-2]
-       +3 -> +4 C : (P95-4, P95-3]
-
-   This yields a "sub-threshold persistence profile".
-
-2. SPATIALLY BALANCED MATCHING
-   The exhaustive matched-pair ensemble reuses blocks many times. Here we
-   construct randomized one-to-one matchings without replacement. Within each
-   replicate, every block appears at most once.
-
-   We repeat the matching for:
-       * Europe-wide
-       * same AR6 region
-       * same country
-
-   and report the distribution of concordance and Q1->Q4 response gradients
-   across randomized replicates.
-
 Input
 -----
 data/derived/recruitment_potential_blocks_v31.csv
