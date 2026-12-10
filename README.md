@@ -93,7 +93,7 @@ published panel definitions and verification limits.
 
 E-OBS v31.0e is publicly available from the E-OBS data portal. CMIP6 historical and ScenarioMIP SSP2--4.5 simulations are publicly available through the Earth System Grid Federation and associated public-cloud mirrors. The analyses use daily tas together with sftlf and areacella, where available. The complete model, ensemble-member, grid-label and analysis-period inventory used here is provided in Table~S1. The archived full 35-row catalog is retained only for source-tracing and is never substituted for the study's selected 22 models.
 
-This repository contains the two analytical workflows, seven main plotting scripts, and a single supplementary plotting entry point with its source calculations. Older figure alternatives are excluded.
+This repository contains the two analytical workflows, seven main plotting scripts, and a single supplementary plotting entry point with its source calculations.
 
 ```bash
 python run.py check
