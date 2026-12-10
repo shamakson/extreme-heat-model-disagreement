@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Compute the locked 1991--2020 E-OBS reference diagnostics.
-
-This stage operates on the full E-OBS rectangular grid but applies one 99%
-completeness mask to every scientific field.  Invalid/ocean cells are written
-as NaN.  The IPCC AR6 European-domain mask is applied in script 05 so this
-large daily computation does not depend on geospatial libraries.
-"""
 from pathlib import Path
 import argparse
 import numpy as np
