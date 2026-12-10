@@ -5,17 +5,6 @@ Supplementary Figure S2
 
 Warm-tail descriptors and disjoint later recruitment.
 
-Purpose
--------
-This script addresses the key reviewer-proofing question:
-
-    Does R1 remain informative about recruitment during +1 -> +2 C
-    after accounting for familiar location/scale and warm-tail descriptors?
-
-The target outcome is deliberately DISJOINT from the interval defining R1:
-Q_{1->2} is recruited from reference temperatures in (u-2, u-1], whereas
-R1 is defined from (u-1, u].
-
 Panels
 ------
 (a) R1 versus the Bekris-style 0.5-sigma shift ratio.
