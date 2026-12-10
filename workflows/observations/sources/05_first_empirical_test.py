@@ -1,24 +1,4 @@
 #!/usr/bin/env python3
-"""First empirical threshold-recruitment diagnostics on a strict Europe land domain.
-
-This is a drop-in replacement for scripts/05_first_empirical_test.py in v0.3.
-No package/module changes are required.
-
-Domain definition
------------------
-The analysis mask is the intersection of:
-  1. the existing IPCC AR6 European climate-region union (GIC, NEU, WCE, EEU, MED),
-  2. Natural Earth 1:50m sovereign/admin polygons whose CONTINENT field is Europe,
-  3. the E-OBS common completeness mask (default >= 99%).
-
-This removes North Africa, the Levant and other non-European parts of the AR6 MED
-climate region while retaining the AR6 climate-region labels for regional summaries.
-Under Natural Earth's geographical continent assignment, Turkey and Cyprus are not
-included by default. Use --include-cyprus to add Cyprus explicitly if desired.
-
-The script reuses the existing derived NetCDF. It does not reread or recompute the
-4.5-GB daily E-OBS file.
-"""
 from __future__ import annotations
 
 import argparse
