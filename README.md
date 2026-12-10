@@ -10,7 +10,7 @@ config/data_paths.example.json
 workflows/
   observations/source/  # E-OBS reference, matched blocks, tail diagnostics
   cmip6/source/         # 22-model historical, SSP2–4.5, crossed, Figure 7
-threshold_recruitment/   # documented reconstructed functions, original package not supplied
+threshold_recruitment/   
 cmip6_inventory/        # 22 selected models and original 35-entry catalog
 figures/
   01_observed_matched_climates.py
