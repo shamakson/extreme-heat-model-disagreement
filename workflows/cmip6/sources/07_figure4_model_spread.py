@@ -9,9 +9,6 @@ Paper:
     "Historical temperature-distribution structure shapes
      climate-model spread in future extreme-heat burden"
 
-THIS SCRIPT IS LOCAL ONLY.
-It does not access the CMIP6 cloud.
-
 SCIENTIFIC QUESTION
 -------------------
 Does historical near-threshold temperature structure provide
