@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """
 Script 13 — recruitment potential, EHD trajectories, and a disjoint later-response test.
-
-Primary novelty test
 --------------------
 R1 = P(P95-1 < T <= P95) is structurally coupled to recruitment during 0->+1 C.
 The clean test here asks whether R1 contains information about recruitment during
