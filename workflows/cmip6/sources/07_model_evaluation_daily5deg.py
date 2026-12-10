@@ -3,7 +3,6 @@
 
 Input per model is a daily temperature NetCDF already aggregated to common 5°
 from native daily source cells. E-OBS has identical time period and JJA season.
-The script does NOT derive a 5° series from a precomputed native P95.
 """
 from __future__ import annotations
 import argparse, json
