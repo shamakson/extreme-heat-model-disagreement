@@ -1,0 +1,7 @@
+{
+  "eobs_daily_netcdf": "/ABSOLUTE/PATH/TO/tg_ens_mean_0.1deg_reg_v31.0e.nc",
+  "figure7_eobs_daily_5deg_netcdf": "/ABSOLUTE/PATH/TO/EOBS_1985_2014_JJA_daily_5deg.nc",
+  "figure7_cmip6_daily_5deg_directory": "/ABSOLUTE/PATH/TO/CMIP6_1985_2014_JJA_daily_5deg",
+  "note": "Provide model NetCDF filenames <source_id>.nc, daily 5-degree JJA temperature. Units may be Kelvin or Celsius; datasets must contain a calendar time coordinate. Processing prerequisites documented in README.",
+  "cmip6_catalog_csv": ""
+}
