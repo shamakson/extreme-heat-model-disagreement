@@ -68,14 +68,6 @@ Primary land mask:
 Area weighting:
     areacella * sftlf / 100
 
-IMPORTANT
----------
-All distributional diagnostics are calculated on the model-native
-grid before any regridding.
-
-This version deliberately retains model-defined local warm seasons.
-A common observationally defined season will later be implemented
-as a sensitivity analysis.
 """
 
 from __future__ import annotations
