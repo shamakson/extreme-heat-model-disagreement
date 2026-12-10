@@ -1,0 +1,56 @@
+{
+  "S1": {
+    "pdf": "figureS1_nc_absolute_threshold_exceedance_expansion.pdf",
+    "description": "Fixed absolute thresholds (25 / 27.5 degC): rank correlations, matched directionality and temperature-controlled partial ranks",
+    "source": "16_absolute_threshold_recruitment_robustness.py + 22_supplement_S6_absolute_threshold_controls.py",
+    "requires": "E-OBS reference diagnostics, source E-OBS daily file, Natural Earth boundaries"
+  },
+  "S2": {
+    "pdf": "figureS2_percentile_threshold_exceedance_expansion.pdf",
+    "description": "P90, P95, P97.5: 1 degree expansion share, match quartile response, geographic directional consistency",
+    "source": "11_threshold_sensitivity.py",
+    "requires": "E-OBS daily, strict reference diagnostics, Natural Earth boundaries"
+  },
+  "S3": {
+    "pdf": "FigS_Fig5_ensemble_robustness.pdf",
+    "description": "22-model crossed-factorial leave-one-out sensitivity",
+    "source": "09_fig5_ensemble_robustness.py",
+    "requires": "Fig4_common_grid_future_decomposition.nc, shift-response NetCDF, 22-model inventory"
+  },
+  "S4": {
+    "pdf": "FigS_multimember_internal_variability.pdf",
+    "description": "19 realisations across 5 models: \u0394B, I, X, D",
+    "source": "10_multimember_internal_variability.py",
+    "requires": "CMIP6 Google Cloud; 22-model inventory and common-grid file"
+  },
+  "S5": {
+    "pdf": "FigS_common_GWL_sensitivity.pdf",
+    "description": "+2 degC GWL sensitivity relative to 1850\u20131900",
+    "source": "11_common_gwl_sensitivity.py",
+    "requires": "CMIP6 piControl/historical/future data; inventory, common grid"
+  },
+  "S6": {
+    "pdf": "FigS_metric_robustness_equalwarming_crossed.pdf",
+    "description": "P95 exceedance frequency, persistent heat and P99 EHD controlled warming; 22x22 P95 frequency",
+    "source": "12_metric_robustness_compute.py + 12b_metric_robustness_plot.py",
+    "requires": "Additional daily CMIP6 cloud inputs, common-grid field"
+  },
+  "S7": {
+    "pdf": "FigS_metric_robustness_future.pdf",
+    "description": "Actual future changes in alternative extreme heat measures",
+    "source": "12_metric_robustness_compute.py + 12b_metric_robustness_plot.py",
+    "requires": "Shares metric analysis outputs with S6"
+  },
+  "S8": {
+    "pdf": "Supp_variance_diagnostics_revised.pdf",
+    "description": "Original-pairing vs crossed variance; signed variance allocations for simulated futures",
+    "source": "new_fig6_sup2.py (cos-latitude weights)",
+    "requires": "Final Fig4 common-grid NetCDF and crossed shift response"
+  },
+  "S9": {
+    "pdf": "FigS9_clean.pdf",
+    "description": "Model- and institution-held-out validation",
+    "source": "plot_supplementary.py (data-driven S9 panel)",
+    "requires": "Unrounded diagnostics/ensemble/Fig7_validation_summary.json"
+  }
+}
